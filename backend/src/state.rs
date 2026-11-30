@@ -1,2 +1,4 @@
-#[derive(Clone, Default)]
-pub struct AppState;
+#[derive(Clone)]
+pub struct AppState {
+    pub pool: sqlx::PgPool,
+}
